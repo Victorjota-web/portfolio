@@ -28,7 +28,6 @@ body {
   position: relative;
 }
 
-/* Background Canvas */
 #bg-canvas {
   position: fixed;
   top: 0;
@@ -37,8 +36,6 @@ body {
   height: 100vh;
   z-index: -2;
 }
-
-/* Efeito de linhas CRT / TV Antiga */
 .scanline {
   position: fixed;
   top: 0;
