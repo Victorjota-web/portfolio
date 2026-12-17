@@ -38,7 +38,6 @@ body.simple #bg-canvas, body.simple .scanline { display: none; }
   * { animation: none !important; }
 }
 @media (max-width: 600px) {
-  .controls { right: 8px; bottom: 8px; }
   .ctl { font-size: 8px; padding: 6px 8px; }
   #toasts { max-width: 60vw; }
 }
@@ -66,26 +65,23 @@ body.locked .container, body.locked .controls { visibility: hidden; }
 canvas, img { max-width: 100%; }
 
 @media (max-width: 700px) {
-  body { padding-bottom: 90px; }
+  body { padding-bottom: 120px; }
   .container { padding: 12px 10px; gap: 16px; }
   .pixel-box { padding: 14px; }
   .sea-box { padding: 0; }
   .hud-header { justify-content: center; text-align: center; gap: 10px; }
-  .nav-menu { justify-content: center; gap: 6px; }
-  .nav-btn { font-size: 9px; padding: 8px; }
   .hero { padding: 28px 14px; }
-  .hero-actions, .contact-buttons { flex-direction: column; align-items: stretch; }
-  .hero-actions .pixel-btn, .contact-buttons .pixel-btn { text-align: center; }
   .job-header { flex-direction: column; }
-  .next { text-align: center; }
-  .next .pixel-btn { display: block; }
-  .controls { left: 8px; right: 8px; bottom: 8px; flex-direction: row; flex-wrap: wrap; justify-content: center; }
-  #toasts { bottom: 96px; max-width: 80vw; }
   #title-screen { gap: 16px; }
+  .nav-menu { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .nav-btn { font-size: 9px; padding: 10px 6px; text-align: center; }
+  .nav-btn:last-child { grid-column: span 2; }
+  .controls { left: auto; right: 8px; bottom: 8px; align-items: stretch; }
+  .ctl { font-size: 7px; padding: 6px 8px; text-align: center; }
+  #toasts { top: 8px; bottom: auto; left: 8px; right: 8px; max-width: none; }
 }
 
 @media (max-width: 380px) {
-  .nav-btn { font-size: 8px; padding: 6px; }
-  .ctl { font-size: 7px; padding: 5px 6px; }
+  .nav-btn { font-size: 8px; padding: 9px 4px; }
   .ts-hint, .ts-top { font-size: 8px; }
 }
