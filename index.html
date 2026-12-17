@@ -19,11 +19,23 @@
   <meta property="og:type" content="website">
 </head>
 
-<body>
+<body class="locked">
 
   <canvas id="bg-canvas"></canvas>
 
   <div class="scanline"></div>
+
+  <div id="title-screen">
+    <p class="ts-top">© 2026 · 1 PLAYER</p>
+    <h1 class="ts-logo glitch-text">VICTOR<br>JORDÃO</h1>
+    <p class="ts-sub">8-BIT PORTFOLIO</p>
+    <div class="ts-menu">
+      <button id="btn-start" class="pixel-btn primary blink">▶ START GAME</button>
+      <button id="btn-skip" class="pixel-btn sm">RECRUITER MODE</button>
+    </div>
+    <p class="ts-hint">PRESS ENTER TO START · ESC = PAUSE</p>
+    <p class="ts-hint" id="ts-ach"></p>
+  </div>
 
   <div class="container">
 
@@ -36,6 +48,7 @@
         <span class="label">CLASS:</span>
         <span class="value green">FRONT-END & DATA ANALYST</span>
       </div>
+      <div class="player-stats"><span class="label">LEVEL:</span> <span class="value yellow" id="lvl">1</span></div>
       <div class="hp-bar-container">
         <span>HP</span>
         <div class="hp-bar">
@@ -45,13 +58,18 @@
     </header>
 
     <nav class="pixel-box nav-menu">
+      <a href="#home" class="nav-btn active">HOME</a>
       <a href="#about" class="nav-btn">ABOUT</a>
       <a href="#projects" class="nav-btn">QUESTS (PROJECTS)</a>
       <a href="#experience" class="nav-btn">EXPERIENCE</a>
       <a href="#contact" class="nav-btn">CONTACT</a>
     </nav>
 
-    <section class="hero pixel-box">
+    <section id="voyage" class="pixel-box sea-box">
+      <canvas id="sea" width="200" height="64" aria-label="Boat sailing between islands"></canvas>
+    </section>
+
+    <section id="home" class="hero pixel-box tab-panel show">
       <h1 class="glitch-text">PRESS START!</h1>
       <p class="subtitle">Front-End Developer & IT Assistant based in Brasília, Brazil.</p>
       <div class="hero-actions">
@@ -60,7 +78,7 @@
       </div>
     </section>
 
-    <section id="about" class="pixel-box">
+    <section id="about" class="pixel-box tab-panel">
       <h2 class="section-title">&gt; ABOUT THE PLAYER</h2>
       <p class="bio-text">
         Currently working as an IT Assistant and pursuing a degree in Systems Analysis and Development, I have hands-on
@@ -82,7 +100,7 @@
       </div>
     </section>
 
-    <section id="projects" class="pixel-box">
+    <section id="projects" class="pixel-box tab-panel">
       <h2 class="section-title">&gt; COMPLETED QUESTS (PROJECTS)</h2>
       <div class="projects-grid">
 
@@ -146,7 +164,7 @@
       </div>
     </section>
 
-    <section id="experience" class="pixel-box">
+    <section id="experience" class="pixel-box tab-panel">
       <h2 class="section-title">&gt; LEVEL HISTORY (KEY EXPERIENCES)</h2>
 
       <div class="timeline">
@@ -186,16 +204,16 @@
       </div>
     </section>
 
-    <section id="contact" class="pixel-box text-center">
+    <section id="contact" class="pixel-box text-center tab-panel">
       <h2 class="section-title">&gt; INSERT COIN (CONTACT)</h2>
       <p>Looking for a developer focused on problem-solving with a solid background in tech support and front-end?</p>
 
       <div class="contact-buttons">
-        <a href="mailto:vitinjordao@gmail.com" class="pixel-btn primary">EMAIL</a>
-        <a href="https://linkedin.com/in/victor-jordão-b53a68244" target="_blank" class="pixel-btn">LINKEDIN</a>
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=vitinjordao@gmail.com&amp;su=Hello%20Victor" target="_blank" rel="noopener" class="pixel-btn primary">EMAIL</a>
+        <a href="https://linkedin.com/in/victor-jord%C3%A3o-b53a68244" target="_blank" class="pixel-btn">LINKEDIN</a>
         <a href="https://wa.me/61996234815" target="_blank" class="pixel-btn">WHATSAPP</a>
       </div>
-      <p class="contact-sub">Brasília, Brazil | +55 (61) 99623-4815</p>
+      <p class="contact-sub">vitinjordao@gmail.com | Brasília, Brazil | +55 (61) 99623-4815</p>
     </section>
 
     <footer class="footer">
